@@ -29,13 +29,13 @@ npm install --save-dev swc-plugin-component-annotate
 ### Compatibility
 
 The plugin tracks the latest Rspack. It's compiled against `swc_core` 85.1.0,
-the version `@rspack/core` 2.3.4 embeds, and CI runs it through
-`@rspack/core` 2.3.4 and `@swc/core` 1.16.22.
+the version `@rspack/core` 2.3.5 embeds, and CI runs it through
+`@rspack/core` 2.3.5 and `@swc/core` 1.16.22.
 
 Older hosts load the same wasm. The plugin ABI is SWC's AST schema (still
 version 1), not the crate majors: `swc_ecma_ast` and `swc_common` took new
 majors in `swc_core` 83 and 85 without changing the AST a plugin sees. This
-release was also checked by hand on `@rspack/core` 2.2.0 through 2.3.3 and
+release was also checked by hand on `@rspack/core` 2.2.0 through 2.3.4 and
 `@swc/core` 1.16.1 through 1.16.18, but CI only covers the latest, so pin
 an older plugin release if a newer one stops loading on an older host.
 
